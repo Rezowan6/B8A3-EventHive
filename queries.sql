@@ -28,5 +28,18 @@ WHERE NOT EXISTS (
 )
 ORDER BY e.id ASC;
 
+-- Query 3: Available Tech Events
+SELECT
+    e.id AS event_id,
+    e.title,
+    e.available_seats,
+    e.price
+FROM events AS e
+WHERE e.category = 'tech'
+  AND e.available_seats > 0
+  AND e.event_date >= TIMESTAMPTZ '2027-02-01 09:00:00+06'
+ORDER BY e.event_date ASC, e.id ASC;
+
+
 
 
