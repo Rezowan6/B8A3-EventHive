@@ -117,7 +117,7 @@ ERD-তে তিনটি Table, Field, Data Type, PK, FK, Constraints এব�
 
 ## Viva Video
 
-**Viva Video Link:** `[এখানে আপনার Public Viva Video Link দিন]`
+**Viva Video Link:** [https://drive.google.com/drive/folders/1OL8WYXatw7PB2gJWYZ1Xba_qGGxUSdrb]
 
 চারটি Viva প্রশ্নের উত্তর ভিডিওতে দেওয়া হবে। প্রতিটি উত্তর ২–৪ মিনিটের হবে এবং পুরো সময় Face Camera-তে দৃশ্যমান থাকবে।
 
