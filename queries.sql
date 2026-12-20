@@ -1,4 +1,3 @@
--- Query 1: Booking History
 SELECT
     b.id AS booking_id,
     u.name AS attendee_name,
@@ -14,8 +13,6 @@ INNER JOIN events AS e
     ON b.event_id = e.id
 ORDER BY b.id ASC;
 
-
--- Query 2: Events with No Booking History
 SELECT
     e.id AS event_id,
     e.title,
@@ -28,7 +25,6 @@ WHERE NOT EXISTS (
 )
 ORDER BY e.id ASC;
 
--- Query 3: Available Tech Events
 SELECT
     e.id AS event_id,
     e.title,
@@ -40,7 +36,6 @@ WHERE e.category = 'tech'
   AND e.event_date >= TIMESTAMPTZ '2027-02-01 09:00:00+06'
 ORDER BY e.event_date ASC, e.id ASC;
 
--- Query 4: Ticket Sales and Revenue
 SELECT
     e.id AS event_id,
     e.title,
