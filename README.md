@@ -1,7 +1,5 @@
 # EventHive — Database Design & SQL Queries
 
-**Batch 8 · Assignment 3 · PostgreSQL**
-
 ## Project Overview
 
 EventHive হলো একটি Event Ticket Booking Database Project। এখানে Users, Events এবং Bookings-এর তথ্য রাখা হয়। এই Database দিয়ে Booking History, Booking না হওয়া Event এবং Ticket Sales ও Revenue বের করা যায়।
@@ -83,7 +81,7 @@ User ও Organizer-এর Account Information রাখে।
 
 ## ERD
 
-**ERD Link:** `[এখানে আপনার Public ERD Link দিন]`
+ERD Link: [https://drawsql.app/teams/rezowan-mia/diagrams/eventhive](https://drawsql.app/teams/rezowan-mia/diagrams/eventhive)
 
 ERD-তে তিনটি Table, Field, Data Type, PK, FK, Constraints এবং Relationship দেখানো হয়েছে।
 
